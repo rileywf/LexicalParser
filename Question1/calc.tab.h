@@ -51,25 +51,10 @@ extern int yydebug;
     TIMES = 261,
     DIVIDE = 262,
     POWER = 263,
-    MOD = 264,
-    ABS = 265,
-    EXP = 266,
-    MODF = 267,
-    COS = 268,
-    SIN = 269,
-    TAN = 270,
-    ACOS = 271,
-    ASIN = 272,
-    ATAN = 273,
-    CEIL = 274,
-    FLOOR = 275,
-    SQRT = 276,
-    LOG = 277,
-    LOG10 = 278,
-    LEFT = 279,
-    RIGHT = 280,
-    END = 281,
-    NEG = 282
+    LEFT = 264,
+    RIGHT = 265,
+    END = 266,
+    NEG = 267
   };
 #endif
 
