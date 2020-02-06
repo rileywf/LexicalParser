@@ -51,22 +51,22 @@ Expression:
   /* Ceiling */
 | CEIL LEFT Expression RIGHT { printf("ceil()"); }
   /* Floor */
-| FLOOR LEFT Expression RIGHT { printf("-"); }
+| FLOOR LEFT Expression RIGHT { printf("floor()"); }
   /* Modulo*/
-| Expression MOD Expression { printf("-"); }
+| Expression MOD Expression { printf("%"); }
 /*  Absolute Grammar*/
-| ABS LEFT Expression RIGHT { printf("-"); }
+| ABS LEFT Expression RIGHT { printf("abs()"); }
 /* Square Root */
-| SQRT LEFT Expression RIGHT { printf("-"); }
-| LOG LEFT Expression RIGHT { printf("-"); }
-| LOG10 LEFT Expression RIGHT { printf("-"); }
-| EXP LEFT Expression RIGHT { printf("-"); }
-| COS LEFT Expression RIGHT { printf("-"); }
-| SIN LEFT Expression RIGHT { printf("-"); }
-| TAN LEFT Expression RIGHT { printf("-"); }
-| ACOS LEFT Expression RIGHT { printf("-"); }
-| ASIN LEFT Expression RIGHT { printf("-"); }
-| ATAN LEFT Expression RIGHT { printf("-"); }
+| SQRT LEFT Expression RIGHT { printf("sqrt()"); }
+| LOG LEFT Expression RIGHT { printf("log()"); }
+| LOG10 LEFT Expression RIGHT { printf("log10()"); }
+| EXP LEFT Expression RIGHT { printf("exp()"); }
+| COS LEFT Expression RIGHT { printf("cos()"); }
+| SIN LEFT Expression RIGHT { printf("sin()"); }
+| TAN LEFT Expression RIGHT { printf("tan()"); }
+| ACOS LEFT Expression RIGHT { printf("acos()"); }
+| ASIN LEFT Expression RIGHT { printf("asin()"); }
+| ATAN LEFT Expression RIGHT { printf("atan()"); }
 | LEFT Expression RIGHT { $$=$2; }
 | NUMBER { printf("%g ", yylval); }
 ;
